@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2b101c">
+<title>Sufanpreet & JashanPreet | Wedding Invitation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap');
+
+:root {
+  --wine:#2b101c;
+  --wine2:#451b2c;
+  --gold:#d9b66e;
+  --cream:#fff4df;
+  --muted:#e5d1b0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--wine);color:var(--cream);
+ font-family:Poppins,sans-serif;text-align:center;
+}
+button{font-family:inherit;cursor:pointer}
+section{padding:75px 20px;position:relative;overflow:hidden}
+h2{
+ font-family:"Playfair Display",serif;
+ color:var(--gold);font-size:clamp(30px,6vw,44px);
+ font-weight:500;margin:10px 0 20px;
+}
+h3{font-family:"Playfair Display",serif;color:var(--gold)}
+p{line-height:1.9;font-size:14px}
+.gold{color:var(--gold)}
+.script{font-family:"Great Vibes",cursive}
+.small{font-size:11px;letter-spacing:3px;color:var(--muted)}
+.ornament{color:var(--gold);font-size:26px;letter-spacing:8px}
+.line{
+ width:100px;height:1px;background:var(--gold);
+ margin:22px auto;
+}
+.hero{
+ min-height:100vh;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ padding:35px 20px;
+ background:
+ radial-gradient(ellipse at center,#592b3d 0%,#351522 52%,#1e0a13 100%);
+}
+.frame{
+ width:min(100%,520px);border:1px solid var(--gold);
+ padding:36px 22px;outline:1px solid #a77d45;
+ outline-offset:-9px;position:relative;
+}
+.hero .script{font-size:clamp(43px,10vw,67px);color:var(--gold)}
+.hero h1{
+ font-family:"Cormorant Garamond",serif;
+ font-size:clamp(36px,8vw,54px);font-weight:500;
+ line-height:1.15;margin:5px 0;
+}
+.hero .date{font-size:22px;letter-spacing:5px;color:var(--gold)}
+.enter{
+ background:var(--gold);color:var(--wine);border:0;
+ padding:13px 30px;margin-top:28px;
+ letter-spacing:2px;font-size:11px;
+}
+.enter:hover{background:var(--cream)}
+.intro{background:#381725}
+.event-grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:16px;max-width:850px;margin:35px auto;
+}
+.event{
+ border:1px solid #a9854f;padding:25px 15px;
+ background:linear-gradient(145deg,#492334,#2b101c);
+}
+.event .day{font-family:"Playfair Display",serif;font-size:35px;color:var(--gold)}
+.event .month{font-size:11px;letter-spacing:3px}
+.event h3{font-size:19px}
+.family{
+ background:#321421;
+}
+.family-grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:25px;max-width:750px;margin:35px auto;
+}
+.family-card{
+ padding:28px 15px;border:1px solid #977448;
+}
+.family-card .script{font-size:35px;color:var(--gold)}
+.countdown{
+ display:flex;justify-content:center;gap:12px;
+ flex-wrap:wrap;margin:35px auto;
+}
+.count{
+ border:1px solid var(--gold);padding:16px 10px;min-width:72px;
+ background:#421e2d;
+}
+.count strong{display:block;color:var(--gold);font-size:28px}
+.count span{font-size:9px;letter-spacing:2px}
+.laavan{
+ max-width:700px;margin:20px auto;text-align:left;
+ border-bottom:1px solid #88663e;padding:18px 8px;
+}
+.laavan h3{margin:0 0 8px}
+.venue{background:#381725}
+.venue-box{
+ max-width:600px;margin:25px auto;border:1px solid var(--gold);
+ padding:35px 20px;
+}
+.link-button{
+ display:inline-block;text-decoration:none;
+ color:var(--wine);background:var(--gold);
+ padding:13px 24px;margin:10px 5px;
+ font-size:11px;letter-spacing:1px;
+}
+footer{padding:50px 15px;background:#1e0a13}
+footer .script{font-size:44px;color:var(--gold)}
+#invitation{display:none}
+#invitation.show{display:block;animation:fade .9s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.flower{font-size:25px;color:var(--gold)}
+.music-btn{
+ position:fixed;right:16px;bottom:18px;z-index:10;
+ border:1px solid var(--gold);border-radius:50%;
+ width:48px;height:48px;background:#421e2d;color:var(--gold);
+ font-size:19px;
+}
+.note{font-size:11px;color:#d7c4a6}
+@media(max-width:500px){
+ section{padding:60px 17px}
+ .frame{padding:35px 16px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING INVITATION -->
+<section class="hero" id="cover">
+ <div class="frame">
+  <div class="ornament">✦ ❈ ✦</div>
+  <p class="small">ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ</p>
+  <p class="small">WITH THE BLESSINGS OF WAHEGURU</p>
+  <div class="script">Wedding Invitation</div>
+  <div class="line"></div>
+  <h1>Sufanpreet Kaur</h1>
+  <p class="gold">AND</p>
+  <h1>Dr. JashanPreet Singh</h1>
+  <div class="line"></div>
+  <p class="small">JOYFULLY INVITE YOU TO CELEBRATE THEIR UNION</p>
+  <p class="date">25 · 01 · 2027</p>
+  <p class="gold">JALANDHAR · PUNJAB</p>
+  <button class="enter" onclick="openInvitation()">OPEN INVITATION ✦</button>
+  <p class="note">A celebration of love, faith and togetherness</p>
+ </div>
+</section>
+
+<main id="invitation">
+
+<!-- WELCOME -->
+<section class="intro">
+ <div class="flower">❧ ✦ ❧</div>
+ <p class="small">TWO FAMILIES · ONE BEAUTIFUL JOURNEY</p>
+ <h2>With Love & Blessings</h2>
+ <p>
+  With the grace of Waheguru and blessings of our families,
+  we invite you to join us as we celebrate the beginning
+  of a beautiful new chapter.
+ </p>
+ <div class="script gold" style="font-size:45px">
+  Sufanpreet & JashanPreet
+ </div>
+ <div class="ornament">❈</div>
+</section>
+
+<!-- FAMILIES -->
+<section class="family">
+ <p class="small">OUR BELOVED FAMILIES</p>
+ <h2>With the Blessings of</h2>
+ <div class="family-grid">
+  <div class="family-card">
+   <div class="script">Bride's Family</div>
+   <div class="line"></div>
+   <h3>S. Lakhvir Singh</h3>
+   <p>and</p>
+   <h3>Amardeep Kaur</h3>
+  </div>
+  <div class="family-card">
+   <div class="script">Groom's Family</div>
+   <div class="line"></div>
+   <h3>Late S. Narinder Singh</h3>
+   <p>and</p>
+   <h3>Jasbir Kaur</h3>
+  </div>
+ </div>
+ <p class="note">Remembering with love and respect those who bless us from above.</p>
+</section>
+
+<!-- COUNTDOWN -->
+<section>
+ <p class="small">THE COUNTDOWN BEGINS</p>
+ <h2>Until We Say Yes!</h2>
+ <div class="countdown">
+  <div class="count"><strong id="days">--</strong><span>DAYS</span></div>
+  <div class="count"><strong id="hours">--</strong><span>HOURS</span></div>
+  <div class="count"><strong id="minutes">--</strong><span>MINUTES</span></div>
+  <div class="count"><strong id="seconds">--</strong><span>SECONDS</span></div>
+ </div>
+ <p class="gold">25 January 2027</p>
+</section>
+
+<!-- EVENTS -->
+<section class="intro">
+ <p class="small">SAVE THE DATES</p>
+ <h2>Wedding Celebrations</h2>
+ <p>Join us for moments filled with prayers, joy and love.</p>
+ <div class="event-grid">
+  <div class="event">
+   <div class="day">20</div>
+   <div class="month">JANUARY 2027</div>
+   <h3>Path Arambh</h3>
+   <p>The beginning of the sacred Akhand Path Sahib.</p>
+  </div>
+  <div class="event">
+   <div class="day">22</div>
+   <div class="month">JANUARY 2027</div>
+   <h3>Shri Akhand Path Bhog</h3>
+   <p>Seeking Waheguru's blessings with prayers and devotion.</p>
+  </div>
+  <div class="event">
+   <div class="day">23</div>
+   <div class="month">JANUARY 2027</div>
+   <h3>Jagoo</h3>
+   <p>An evening of music, dancing and celebration.</p>
+  </div>
+  <div class="event">
+   <div class="day">25</div>
+   <div class="month">JANUARY 2027</div>
+   <h3>Wedding Day</h3>
+   <p>Celebrating the sacred union of Sufanpreet and JashanPreet.</p>
+  </div>
+ </div>
+</section>
+
+<!-- FOUR LAAVAN -->
+<section>
+ <p class="small">THE SACRED ANAND KARAJ</p>
+ <h2>The Four Laavan</h2>
+ <p>
+  Four sacred hymns representing the spiritual journey
+  of two souls united in the presence of Waheguru.
+ </p>
+ <div class="laavan">
+  <h3>First Laav – The Beginning</h3>
+  <p>A life guided by faith, righteousness and devotion.</p>
+ </div>
+ <div class="laavan">
+  <h3>Second Laav – Growing Together</h3>
+  <p>Strengthening love through spiritual understanding.</p>
+ </div>
+ <div class="laavan">
+  <h3>Third Laav – True Love</h3>
+  <p>Deepening devotion and finding peace in divine love.</p>
+ </div>
+ <div class="laavan">
+  <h3>Fourth Laav – Eternal Union</h3>
+  <p>Finding spiritual fulfilment and lasting unity in Waheguru.</p>
+ </div>
+ <p class="note">These are brief English summaries, not the original Gurbani verses.</p>
+</section>
+
+<!-- VENUE -->
+<section class="venue">
+ <p class="small">CELEBRATE WITH US</p>
+ <h2>The Wedding Venue</h2>
+ <div class="venue-box">
+  <div class="flower">✦ ❈ ✦</div>
+  <h3 style="font-size:26px">Elysium Grand</h3>
+  <p>Hoshiarpur Road<br>Jalandhar, Punjab, India</p>
+  <a class="link-button"
+     href="https://www.google.com/maps/search/?api=1&query=Elysium+Grand+Hoshiarpur+Road+Jalandhar+Punjab"
+     target="_blank" rel="noopener">
+     GET DIRECTIONS ↗
+  </a>
+ </div>
+</section>
+
+<!-- RSVP -->
+<section>
+ <p class="small">YOUR PRESENCE IS OUR PRESENT</p>
+ <h2>Join Our Celebration</h2>
+ <p>
+  Your love and blessings will make our special day
+  even more memorable.
+ </p>
+ <a class="link-button"
+    href="https://wa.me/?text=Congratulations%20Sufanpreet%20and%20JashanPreet!%20We%20are%20happy%20to%20celebrate%20with%20you."
+    target="_blank" rel="noopener">
+    SEND YOUR WISHES ON WHATSAPP
+ </a>
+</section>
+
+<footer>
+ <div class="ornament">✦ ❈ ✦</div>
+ <p class="small">WITH LOVE AND BLESSINGS</p>
+ <div class="script">Sufanpreet & JashanPreet</div>
+ <p>25 January 2027</p>
+ <p class="gold">ੴ</p>
+ <p class="note">Made with love for our special day.</p>
+</footer>
+
+</main>
+
+<!-- MUSIC CONTROL -->
+<audio id="weddingMusic" loop preload="none">
+ <source src="music.mp3" type="audio/mpeg">
+</audio>
+<button class="music-btn" id="musicButton"
+ onclick="toggleMusic()" aria-label="Play or pause music">♫</button>
+
+<script>
+function openInvitation(){
+ document.getElementById("invitation").classList.add("show");
+ document.getElementById("cover").style.display="none";
+ window.scrollTo(0,0);
+}
+
+const weddingDate = new Date("2027-01-25T00:00:00+05:30").getTime();
+
+function updateCountdown(){
+ const now = Date.now();
+ const difference = weddingDate-now;
+
+ if(difference<=0){
+  ["days","hours","minutes","seconds"].forEach(id=>{
+   document.getElementById(id).textContent="0";
+  });
+  return;
+ }
+
+ document.getElementById("days").textContent=
+  Math.floor(difference/86400000);
+ document.getElementById("hours").textContent=
+  Math.floor((difference%86400000)/3600000);
+ document.getElementById("minutes").textContent=
+  Math.floor((difference%3600000)/60000);
+ document.getElementById("seconds").textContent=
+  Math.floor((difference%60000)/1000);
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+const music=document.getElementById("weddingMusic");
+const musicButton=document.getElementById("musicButton");
+
+async function toggleMusic(){
+ if(music.paused){
+  try{
+   await music.play();
+   musicButton.textContent="Ⅱ";
+  }catch(error){
+   alert("Please add a royalty-free music.mp3 file beside index.html first.");
+  }
+ }else{
+  music.pause();
+  musicButton.textContent="♫";
+ }
+}
+</script>
+</body>
+</html>

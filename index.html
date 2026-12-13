@@ -102,11 +102,11 @@ h2{font-family:'Allura','Cormorant Garamond',serif;font-weight:400;font-size:cla
 </div>
 
 <!-- Optional Gurbani audio: place your permitted Laavan Kirtan recording beside this HTML as laavan.mp3. -->
-<audio id="laavanAudio" preload="none" loop>
+<audio id="laavanAudio" preload="auto" autoplay loop>
  <source src="laavan.mp3" type="audio/mpeg">
 </audio>
 <button class="music-btn" id="musicToggle" type="button" aria-pressed="false" aria-label="Play Laavan Kirtan">♫ &nbsp; PLAY LAAVAN</button>
-<div class="music-status" id="musicStatus" role="status" aria-live="polite">Add your chosen Laavan Kirtan MP3 as <strong>laavan.mp3</strong> beside index.html in GitHub.</div>
+<div class="music-status" id="musicStatus" role="status" aria-live="polite">If music does not start automatically, tap <strong>PLAY LAAVAN</strong> (some browsers block autoplay).</div>
 
 <section class="hero" id="cover" aria-label="Wedding invitation cover">
  <div class="cover-card">
@@ -204,24 +204,35 @@ h2{font-family:'Allura','Cormorant Garamond',serif;font-weight:400;font-size:cla
  const musicToggle=document.getElementById('musicToggle');
  const musicStatus=document.getElementById('musicStatus');
  let statusTimer;
+ function showMusicPlaying(){
+   musicToggle.innerHTML='Ⅱ &nbsp; PAUSE LAAVAN';
+   musicToggle.setAttribute('aria-pressed','true');
+   musicToggle.setAttribute('aria-label','Pause Laavan Kirtan');
+   musicStatus.style.display='none';
+ }
+ function showMusicPaused(){
+   musicToggle.innerHTML='♫ &nbsp; PLAY LAAVAN';
+   musicToggle.setAttribute('aria-pressed','false');
+   musicToggle.setAttribute('aria-label','Play Laavan Kirtan');
+ }
+ async function startLaavan(){
+   try{
+     await laavanAudio.play();
+     showMusicPlaying();
+     return true;
+   }catch(error){
+     musicStatus.style.display='block';
+     return false;
+   }
+ }
+ // Try to start as soon as the page opens. Browsers may block sound autoplay.
+ startLaavan();
  musicToggle.addEventListener('click',async function(){
    if(laavanAudio.paused){
-     try{
-       await laavanAudio.play();
-       musicToggle.innerHTML='Ⅱ &nbsp; PAUSE LAAVAN';
-       musicToggle.setAttribute('aria-pressed','true');
-       musicToggle.setAttribute('aria-label','Pause Laavan Kirtan');
-       musicStatus.style.display='none';
-     }catch(error){
-       musicStatus.style.display='block';
-       clearTimeout(statusTimer);
-       statusTimer=setTimeout(()=>musicStatus.style.display='none',6500);
-     }
+     await startLaavan();
    }else{
      laavanAudio.pause();
-     musicToggle.innerHTML='♫ &nbsp; PLAY LAAVAN';
-     musicToggle.setAttribute('aria-pressed','false');
-     musicToggle.setAttribute('aria-label','Play Laavan Kirtan');
+     showMusicPaused();
    }
  });
  laavanAudio.addEventListener('ended',()=>{
@@ -257,6 +268,8 @@ h2{font-family:'Allura','Cormorant Garamond',serif;font-weight:400;font-size:cla
    invitation.classList.add('show');
    invitation.style.display='block';
    cover.style.display='none';
+   // This tap is a user gesture, so it can start audio if autoplay was blocked.
+   if(laavanAudio.paused) startLaavan();
    window.scrollTo({top:0,behavior:'smooth'});
  });
  const weddingDate=new Date('2027-01-25T10:00:00+05:30').getTime();
